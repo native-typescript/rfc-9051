@@ -8,6 +8,10 @@
 		"url": "https://github.com/native-typescript/rfc-9051/issues"
 	},
 	"description": "An implementation of RFC 9051 in TypeScript.",
+	"devDependencies": {
+		"@types/node": "25.9.1",
+		"typescript": "6.0.3"
+	},
 	"engines": {
 		"node": ">=26.9.0",
 		"npm": ">=11.19.1"
@@ -18,7 +22,9 @@
 		"type": "git",
 		"url": "git+https://github.com/native-typescript/rfc-9051.git"
 	},
-	"scripts": {},
+	"scripts": {
+		"typescript:check": "tsc"
+	},
 	"type": "module",
 	"version": "9.0.0"
 }
