@@ -8,9 +8,10 @@
 		"url": "https://github.com/native-typescript/rfc-9051/issues"
 	},
 	"dependencies": {
-		"@native-typescript/rfc-5322": "15.0.0"
+		"@native-typescript/rfc-5322": "15.0.0",
+		"imapflow": "2.15.0"
 	},
-	"description": "",
+	"description": "An implementation of RFC 9051 in TypeScript.",
 	"devDependencies": {
 		"@commitlint/cli": "21.3.0",
 		"@commitlint/types": "21.3.0",
