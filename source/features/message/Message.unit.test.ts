@@ -1,0 +1,40 @@
+import {envelope_} from "./envelope/module.ts";
+import type {flags_} from "./flags/module.ts";
+import {Message} from "./Message.ts";
+import {expect} from "expect";
+import {describe, test} from "node:test";
+await describe(`Message`, async function executeTests(): Promise<void> {
+	await test(`constructor assigns fields`, async function executeTest(): Promise<void> {
+		const envelope = new envelope_.Envelope(
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+		);
+		const flags: flags_.Flags = new Set([`\\Seen`, `custom`]);
+		const body: Uint8Array<ArrayBuffer> = new Uint8Array([1, 2, 3]);
+		const internalDate = new Date(`2024-01-01T00:00:00Z`);
+		const message = new Message<Uint8Array<ArrayBuffer>>(
+			body,
+			null,
+			envelope,
+			flags,
+			internalDate,
+			123,
+		);
+		expect(message.body).toBe(body);
+		expect(message.bodystructure).toBeNull();
+		expect(message.envelope).toBe(envelope);
+		expect(message.flags).toBe(flags);
+		expect(message.internaldate).toBe(internalDate);
+		expect(message.uid).toBe(123);
+		return;
+	});
+	return;
+});
