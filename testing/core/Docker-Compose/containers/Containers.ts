@@ -1,3 +1,4 @@
+import type {StartedTestContainer} from "testcontainers";
 export interface Containers {
-	readonly [key: string]: never;
+	readonly dockerMailserver: StartedTestContainer;
 }
